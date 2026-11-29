@@ -3,7 +3,37 @@ layout: default
 title: "Horizon 每日速递 - 2026-11-29"
 date: 2026-11-29
 lang: zh
-updated: "09:00"
+updated: "13:00"
+---
+
+<h2 class="batch-heading">🕐 13:00 雷达更新</h2>
+
+> 从 5 条内容中筛选出 1 条重要资讯。
+
+---
+
+**AI 创作者雷达**
+1. [谷歌要求 AI 代理经 MCP 而非 REST API 接入 Workspace](#b1300-item-ai-creator-1) ⭐️ 7.0/10
+
+---
+
+## AI 创作者雷达
+
+<a id="b1300-item-ai-creator-1"></a>
+### [谷歌要求 AI 代理经 MCP 而非 REST API 接入 Workspace](https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps) ⭐️ 7.0/10
+
+据 The Information 报道（经 Telegram 频道转述），谷歌宣布自 2027 年 2 月起，AI 代理须通过 MCP 服务器接入 Gmail 等 Workspace 应用，不再允许直接调用 REST API。新规覆盖整个 Workspace 系列，意味着 AI 代理读取用户邮件、文档的入口将统一改到谷歌的 MCP 服务器上。消息传出后，开发者中出现明显反对声音，但当前材料未提供反对的具体原因或开发者原话。
+
+telegram · zaihuapd · 11月29日 03:00
+
+**「为何值得注意」** 这是一项有明确时间线的平台级政策变更，直接影响所有构建 Gmail、Docs 等 Workspace 代理的开发者，需在 2027 年 2 月前完成接入方式迁移。谷歌作为平台方强制统一接入协议，涉及对开发者生态的控制权问题；同时，谷歌采纳 MCP 协议本身也值得观察其在 AI 代理基础设施中的战略意图。不过，当前信息仅来自电报频道转述，缺少官方公告原文和技术细节，实际影响范围仍有待确认。
+
+**「内容切入」** 可做角度：从「平台方强制统一 AI 代理接入协议」这一事件出发，讨论谷歌此举对开发者自主权的影响——当平台方决定 AI 代理必须经过自己的 MCP 服务器而非直接调用 REST API 时，开发者在数据访问路径、延迟、可定制性上会失去哪些能力，以及这与 MCP 协议作为开放标准的定位之间是否存在张力。
+
+**标签**: `#MCP协议`, `#Google Workspace`, `#AI代理接入`, `#开发者生态`, `#平台政策`
+
+---
+
 ---
 
 <h2 class="batch-heading">🕐 09:00 雷达更新</h2>
