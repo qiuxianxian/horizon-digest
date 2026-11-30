@@ -3,7 +3,66 @@ layout: default
 title: "Horizon 每日速递 - 2026-11-30"
 date: 2026-11-30
 lang: zh
-updated: "13:00"
+updated: "15:00"
+---
+
+<h2 class="batch-heading">🕐 15:00 雷达更新</h2>
+
+> 从 4 条内容中筛选出 2 条重要资讯。
+
+---
+
+**科技新闻**
+1. [亚马逊拟将自研 AI 芯片从出租转为直接销售，目标年营收 500 至 1000 亿美元](#b1500-item-tech-news-1) ⭐️ 7.0/10
+
+**科技博客**
+1. [气动变形 3D 显示：硅胶柱实现连续曲面](#b1500-item-tech-blog-1) ⭐️ 5.0/10
+
+---
+
+## 科技新闻
+
+<a id="b1500-item-tech-news-1"></a>
+### [亚马逊拟将自研 AI 芯片从出租转为直接销售，目标年营收 500 至 1000 亿美元](https://www.ithome.com/1/034/264.htm) ⭐️ 7.0/10
+
+据彭博社 11 月 30 日报道，亚马逊 CEO 安迪·贾西在财报电话会议上宣布，公司计划将自研 AI 芯片从出租使用权模式转向向其他企业直接销售，打造一项规模达数十亿美元的新业务。创始人杰夫·贝索斯认为该业务有望成为继 Prime 会员、在线商城和 AWS 之后的第四大业务支柱。高管透露该业务同比增长超过 100%，按此速度到 2027 年末规模可能从 500 亿美元翻倍至 1000 亿美元；德桑蒂斯称团队认为自研芯片已具备挑战英伟达、AMD 和谷歌的能力。目前该计划仍处于战略宣布阶段，尚未公布具体芯片型号、定价或客户名单。
+
+telegram · zaihuapd · 11月30日 05:55
+
+**「Trainium 芯片与近期布局」** Trainium 是亚马逊自研的深度学习训练芯片，此前仅部署于 AWS 自有数据中心，以租赁形式供云客户使用，而非直接出售硬件。2026 年 11 月，亚马逊以约 75 亿美元收购 AI 优化技术公司 Decart，被外界视为为 Trainium 芯片对外销售做技术储备的关键一步。
+
+**「对 AI 基础设施采购方的影响」** 对当前依赖英伟达 GPU 的企业和开发者而言，亚马逊若将自研芯片从租赁转为直接销售，将在推理工作负载领域增加一个可选采购渠道——工具检索显示，2025–2026 年英伟达仍占据训练市场 70%–80% 以上份额，但定制芯片在推理场景的渗透率正在加速提升（tool-3-1）。不过，亚马逊目前仅公布了营收目标和战略意图，尚未公布具体芯片型号、性能基准或供货时间线，企业短期内仍无法据此调整采购决策。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/">Amazon snaps up Decart&#x27;s AI optimization tech for... | TechCrunch</a></li>
+<li><a href="https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/">Amazon (AMZN) Q3 2026 Earnings Call Transcript | The Motley Fool</a></li>
+<li><a href="https://royfactory.net/posts/ai/202511/meta-google-tpu-adoption-nvidia-disruption/">Meta&#x27;s Google TPU Adoption: The End of Nvidia &#x27;s AI Chip Monopoly</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI芯片`, `#亚马逊`, `#英伟达竞争`, `#AI基础设施`, `#产业战略`
+
+---
+
+## 科技博客
+
+<a id="b1500-item-tech-blog-1"></a>
+### [气动变形 3D 显示：硅胶柱实现连续曲面](https://hackaday.com/2026/11/29/pneumatically-morphing-display-makes-waves/) ⭐️ 5.0/10
+
+rss · Hackaday · 11月30日 06:00
+
+**「背景」** Soiboi soft 此前已开发基于真空腔体驱动硅胶面板的二维气动显示，但平面像素化限制了其表现力，作者希望将形变从离散像素推进到连续曲面。
+
+**「方案」** 最新迭代在每腔体上方增加一层薄膜和硅胶柱，将腔体与顶层面板连接，使像素被拉入或推出时面板产生连续弯曲而非离散形变，显著降低像素感。结构上仍沿用多路复用腔体矩阵配合气动晶体管控制真空线。制造难点在于内部柱体使 3D 打印模具无法直接脱模，作者用 PVA 水溶性丝材打印模具部分，浇注后在超声波浴中溶解去除。最终演示包括棋盘格、扩散涟漪、扩展螺旋、静态图像，甚至引导弹珠沿表面滚动。文章将此与变形桌面和自动针画显示做了类比，但整体作为项目展示，未深入分析其工程权衡、材料疲劳或适用边界。
+
+**「启示」** 该设计展示了气动软体显示从二维向三维连续形变演进的一种可行路径，PVA 脱模技巧也为含内腔硅胶件的小批量制造提供了实用参考，但作为项目报道，其工程细节和局限性仍有待进一步探讨。
+
+**标签**: `#soft robotics`, `#pneumatic actuation`, `#3D display`, `#fabrication`, `#maker project`
+
+---
+
 ---
 
 <h2 class="batch-heading">🕐 13:00 雷达更新</h2>
