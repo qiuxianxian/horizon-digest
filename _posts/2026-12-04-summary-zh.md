@@ -1,0 +1,156 @@
+---
+layout: default
+title: "Horizon 每日速递 - 2026-12-04"
+date: 2026-12-04
+lang: zh
+updated: "07:00"
+---
+
+> 从 28 条内容中筛选出 7 条重要资讯。
+
+---
+
+**科技新闻**
+1. [Tailscale v1.106 引入后量子密钥交换](#b0700-item-tech-news-1) ⭐️ 7.0/10
+2. [工信部拟制定人形机器人伦理强制性国标](#b0700-item-tech-news-2) ⭐️ 7.0/10
+
+**科技博客**
+1. [CUDA 13.5 中 Tile 与 SIMT 库函数的内核级互操作](#b0700-item-tech-blog-1) ⭐️ 7.0/10
+2. [CSS translate3d\(\) 函数参考](#b0700-item-tech-blog-2) ⭐️ 5.0/10
+3. [从 X11 迁移到 Wayland 的实用替代方案](#b0700-item-tech-blog-3) ⭐️ 5.0/10
+
+**AI 创作者雷达**
+1. [MiniMax 发布开源多模态 MoE 模型 M4，宣称华为芯片推理效率超 GB300](#b0700-item-ai-creator-1) ⭐️ 7.0/10
+2. [深度求索发布 AI 系统性风险管理政策摘要，权重开源分三档](#b0700-item-ai-creator-2) ⭐️ 7.0/10
+
+---
+
+## 科技新闻
+
+<a id="b0700-item-tech-news-1"></a>
+### [Tailscale v1.106 引入后量子密钥交换](https://tailscale.com/blog/pqc-key-exchange) ⭐️ 7.0/10
+
+Tailscale v1.106 在其基于 WireGuard 的网状网络中加入了后量子密钥交换（PQC），使该工具在行业向抗量子密码过渡的过程中迈出了实用一步。根据 tptacek 的分析，此次更新提供的是抗量子的临时密钥交换，而非 WireGuard Noise 握手全部安全属性的完整抗量子能力；该交换在理论上存在中间人攻击（MITM）风险，但 MITM 不在 HNDL 攻击范围内。这属于渐进式采用，而非研究突破。
+
+hackernews · tatersolid · 12月3日 18:29 · [社区讨论](https://news.ycombinator.com/item?id=50750276)
+
+**「背景」** NIST 于 2024 年 8 月发布了首批三项后量子密码标准，其中 FIPS 203（ML-KEM）被定位为通用加密的主要密钥封装机制，具有较小的密钥尺寸和较高的运行速度，为实际部署奠定了基础。Tailscale 此次在 v1.106 中引入后量子密钥交换，正是这一标准化进程在主流网络工具中的落地实践。
+
+**「影响」** 使用 Tailscale 的安全敏感工程师和基础设施团队可升级至 v1.106 以获得抗量子临时密钥交换能力。但完整抗量子保护（尤其是认证环节）仍未解决：thadt 指出，即便 Signal 的 PQXDH 方案仍依赖 X25519 进行认证，说明去曲线认证问题仍是行业未决挑战，用户不应将此次更新视为全面抗量子就绪。
+
+**「社区讨论」** tptacek 提供了最深入的技术分析，区分了抗量子临时密钥交换与完整抗量子安全属性之间的差距，并指出 MITM 风险在 HNDL 攻击模型之外。多位评论者（thadt、coldstartops）表达了类似观点：行业整体推迟了后量子过渡，认证环节的去曲线方案仍是待解难题；pants2 将其类比为 Y2K 式的最后时刻应对。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://csrc.nist.gov/projects/post-quantum-cryptography">Post-Quantum Cryptography | CSRC</a></li>
+<li><a href="https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards">NIST Releases First 3 Finalized Post-Quantum Encryption... | NIST</a></li>
+
+</ul>
+</details>
+
+**标签**: `#post-quantum cryptography`, `#network security`, `#Tailscale`, `#WireGuard`, `#cryptography transition`
+
+---
+
+<a id="b0700-item-tech-news-2"></a>
+### [工信部拟制定人形机器人伦理强制性国标](https://app.xinhuanet.com/news/article.html?articleId=202612027f09109049264d8aaa8a5003807d8d86) ⭐️ 7.0/10
+
+工信部就人形机器人伦理强制性国家标准公开征求意见，核心条款包括禁止机器人诱导用户产生情感依赖、开机期间须持续表明机器人身份、亲密身体接触须经用户事先明确确认、用户可一键关闭情感模式。标准覆盖全生命周期，涉及数据隐私、算法、人机交互、社会公平和问责，要求生物识别数据加密存储、报废时不可逆清除全部数据。目前仍处于草案征求意见阶段，尚未正式发布。
+
+telegram · zaihuapd · 12月3日 13:04
+
+**「背景」** 中国是全球最大的人形机器人生产国，据 BBC 报道，预计今年产量将超过 10 万台。随着人形机器人越来越多地承担情感陪伴角色，用户与机器之间可能形成不健康的情感依赖，BBC 引述相关方指出「人机情感纽带的扭曲持续威胁个人尊严及身心健康」。此次工信部提出的强制性伦理国标草案正是针对这一风险，目前仍处于公开征求意见阶段，尚未正式实施。
+
+**「产业影响」** 若该标准落地，情感陪伴类人形机器人的功能设计和商业模式将受到直接约束，开发者需在产品架构中嵌入持续身份标识、情感模式一键关闭及数据不可逆销毁等机制，合规成本上升。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.bbc.com/news/articles/ckpdwyxg0nn7o">China seeks to regulate relationships between humans and robots</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI监管政策`, `#人形机器人`, `#数据隐私`, `#中国科技政策`, `#AI伦理`
+
+---
+
+## 科技博客
+
+<a id="b0700-item-tech-blog-1"></a>
+### [CUDA 13.5 中 Tile 与 SIMT 库函数的内核级互操作](https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/) ⭐️ 7.0/10
+
+rss · NVIDIA CUDA Technical Blog · 12月3日 18:00
+
+**「背景」** CUDA Tile 允许以数据块（tile）而非线程为单位编写 GPU 内核，编译器自动管理线程映射、共享内存和 Tensor Core。但此前 tile 内核无法直接调用 SIMT 库的设备函数，若计算流程中需要库操作，各阶段必须拆分为独立内核并通过全局内存交换中间结果。
+
+**「方案」** CUDA 13.5 预览版引入 Tile/SIMT 互操作。其编译机制依赖 tilelib 文件——随库分发的描述文件，列出可暴露给 tile 代码的函数、参数和返回类型。编译时，tileiras 根据 tile 形状、数据类型和目标 GPU 查询 tilelib，选择一个兼容的 SIMT 实现（可运行于单线程、单 warp 或整个线程块），随后自动完成数据重排、共享内存分配和屏障插入，将 SIMT 代码链接进同一内核。Python 端通过 foreign\_call 或 nvmath.tile 模块调用，C++ 端通过 \_\_experimental\_foreign\_decl\_\_ 声明配合 \_\_tile\_global\_\_ 内核使用。文章给出两个示例：分布式 3D FFT 将 cuFFTDx 变换与 NVSHMEM 通信融合在同一内核中，在 VR200 NVL72 上 1–64 GPU 范围内性能与 cuFFTMp 相当；表面重建示例将 cuTile 的 TF32 张量核矩阵乘、Warp 的射线投射和 MathDx 的三角求解融合，避免了一次规划迭代中 6.4 GB 协方差中间数据写入全局内存，TF32 精度下结果与双精度解的误差在 2e-6 以内。
+
+**「启示」** Tile/SIMT 互操作的核心价值在于消除 tile 代码与 SIMT 库函数之间的全局内存中间交换，使计算-通信融合和多库协作在单一内核中成为可能；但作为预览 API，其接口和库接入方式仍可能随 CUDA 版本变化，调用自定义 \_\_device\_\_ 函数的支持尚未提供。
+
+**标签**: `#CUDA Tile`, `#SIMT interoperability`, `#GPU kernel fusion`, `#distributed FFT`, `#NVIDIA MathDx`
+
+---
+
+<a id="b0700-item-tech-blog-2"></a>
+### [CSS translate3d\(\) 函数参考](https://css-tricks.com/almanac/functions/t/translate3d/) ⭐️ 5.0/10
+
+rss · CSS-Tricks · 12月3日 16:26
+
+**「背景」** CSS 3D 变换中，translate3d\(\) 是沿 X、Y、Z 三轴移动元素的核心函数，但 Z 轴位移本身不可见，必须配合父元素的 perspective 属性才能产生深度效果。
+
+**「方案」** 该函数接受三个参数：tx 和 ty 支持长度或百分比（分别相对于元素宽度和高度），tz 仅支持长度值，因为深度没有百分比参照。与 translateX/Y/Z 单轴简写等价，但作者指出即使某轴为 0，使用 translate3d\(\) 也能强制浏览器将元素提升为独立合成层以改善动画性能；不过作者也诚实地承认，在现代浏览器中 translate3d\(0,0,0\) 这一技巧已 largely 不再必要，will-change: transform 通常已足够，且过度使用会浪费内存。另一个关键细节是 transform 函数按从右到左的顺序渲染，因此 translate3d\(0,0,100px\) rotateY\(45deg\) 与 rotateY\(45deg\) translate3d\(0,0,100px\) 产生不同结果——类比物理运动，先转再走与先走再转效果不同。
+
+**「启示」** translate3d\(\) 是 CSS 3D 变换中实现深度位移的标准工具，核心价值在于与 perspective 配合产生视觉深度及通过 GPU 合成层提升动画流畅度，但现代浏览器已大幅降低对手动层提升的依赖。
+
+**标签**: `#CSS transforms`, `#3D CSS`, `#GPU compositing`, `#reference documentation`, `#web animation`
+
+---
+
+<a id="b0700-item-tech-blog-3"></a>
+### [从 X11 迁移到 Wayland 的实用替代方案](https://hackaday.com/2026/12/03/linux-fu-the-wayland-submission/) ⭐️ 5.0/10
+
+rss · Hackaday · 12月3日 18:00
+
+**「背景」** OpenSuse 在更新中移除了 X11 登录选项，迫使作者 Al Williams 在一天内完成迁移，主要面临按键重映射和远程显示转发两个工作流问题。
+
+**「方案」** 作者用 xremap 替代 autokey 实现按键重映射，提供了针对浏览器应用的 Emacs 风格快捷键配置及 systemd 服务单元；用 waypipe 替代传统 X11 转发，通过 SSH 隧道将 Wayland 程序画面传输到本地，对纯 X11 程序（如远程 Emacs）则仍需回退到 ssh -X 方式。两个方案均有局限：xremap 功能不如 autokey 完善，waypipe 在 GPU 异常时需加 --no-gpu 参数，且 SSH 连接复用可能导致 DISPLAY 变量冲突。评论区引发了广泛讨论，涉及嵌入式场景下 X11 协议在 128MB 内存设备上的不可替代性、Wayland 对非 Linux 平台的排斥、X11 项目治理争议，以及剪贴板交互体验退化等具体问题。
+
+**「启示」** 作者认为 Wayland 对多数桌面用户「够用」，但并非 X11 的通用替代品——它无法覆盖嵌入式、远程多会话、跨平台等场景，而发行版强制迁移的做法让没有选择权的用户独自承担了过渡成本。
+
+**标签**: `#Wayland migration`, `#X11 forwarding`, `#Linux desktop`, `#xremap`, `#waypipe`
+
+---
+
+## AI 创作者雷达
+
+<a id="b0700-item-ai-creator-1"></a>
+### [MiniMax 发布开源多模态 MoE 模型 M4，宣称华为芯片推理效率超 GB300](https://github.com/MiniMax-AI/MiniMax-M4) ⭐️ 7.0/10
+
+MiniMax 于 2026 年 12 月 3 日在 GitHub 发布 M4，一个开源权重、原生多模态的 MoE 模型，可通过 OpenRouter 调用。公司博客声称在 100 TPS 输出速度下，M4 部署于华为 950DT 的吞吐量达到 Kimi K3.1 部署于 NVIDIA GB300 的 3 倍，而 950DT 的 HBM 容量仅为 GB300 的 50%、算力仅为 13%。Simon Willison 通过 OpenRouter 进行了初步测试，认为各推理档位表现「都还不错」，但 OpenRouter 默认使用 Max 档位。该性能主张目前仅来自公司自身博客，尚无独立第三方验证。
+
+hackernews · cmrdporcupine · 12月3日 15:52 · [社区讨论](https://news.ycombinator.com/item?id=50747624)
+
+**「为什么现在值得关注」** 开源多模态 MoE 模型本身已不罕见，但 M4 将「国产芯片部署」作为核心叙事，且给出了与 GB300 的量化对比，这在开源模型社区中较为少见。已发生的变化是模型权重和技术报告已公开；尚未证实的是其实际推理效率能否在独立环境中复现，以及 M4 是否延续了前代 M2/M3 的基准过拟合问题。
+
+**「内容切入」** 可做角度：以「公司自报 3× 吞吐量 vs. 前代基准过拟合记录」这一张力为线索，梳理 M4 技术报告中的关键设计选择（MoE 路由、多模态融合、强化学习训练），同时对比社区对 M2/M3 实际使用体验的反馈，帮助读者判断「开源模型在国产芯片上的效率叙事」目前处于什么可信度阶段。
+
+**「社区反馈」** 社区对 M4 态度分化：一方面，技术报告的广度和深度获得认可，华为芯片上的成本效率被视为「令人震惊」；另一方面，有用户明确指出 M2 和 M3 存在严重的基准过拟合，实际编码能力远不及 Kimi K2.7/K3.1，建议对 M4 保持谨慎。Simon Willison 的初步测试偏正面，但样本有限且未涉及编码等核心场景。
+
+**标签**: `#开源模型`, `#国产芯片`, `#MoE架构`, `#多模态`, `#推理效率`
+
+---
+
+<a id="b0700-item-ai-creator-2"></a>
+### [深度求索发布 AI 系统性风险管理政策摘要，权重开源分三档](https://fe-static.deepseek.com/chat/transparency/a683d4a380e91fbd5582f08ac33b1afc314e51b3d335c5bdf1827cf536498e18.pdf) ⭐️ 7.0/10
+
+深度求索（DeepSeek）于 2026 年 12 月 3 日发布 AI 系统性风险管理政策摘要，对模型权重开源及网页、API 服务分别评估，在四个风险领域逐项按 L1 至 L3 分档。所有拟开源模型须在关闭服务层防护后接受评测；L1 模型可直接公开权重，L2 及以上须经伦理委员会批准，L3 前沿模型还须通过红线分析，确认剩余风险与红线之间留有充分安全裕度并记录依据。该文件面向开发者、安全研究者及关注开源模型可用性的群体，属于治理层面的政策框架而非模型发布。
+
+telegram · zaihuapd · 12月3日 14:18
+
+**「为什么现在值得注意」** 这是深度求索首次公开系统性风险管理政策框架，为开源模型权重设定了可操作的分级审批流程。对依赖其权重的下游开发者和安全研究者而言，L2 及以上模型不再能无条件获取，实际影响将在后续模型发布时逐步显现。
+
+**「内容切入」** 可做角度：从「关闭服务层防护后评测」这一要求出发，解读深度求索将安全评估从服务层下沉到权重层意味着什么——对开源社区的实际影响是哪些模型会被挡在 L2 门槛之外，以及开发者在获取权重时可能面临的新流程。
+
+**标签**: `#DeepSeek`, `#开源模型治理`, `#AI安全`, `#系统性风险管理`, `#模型权重分级`
+
+---
