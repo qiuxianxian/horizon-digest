@@ -3,7 +3,69 @@ layout: default
 title: "Horizon 每日速递 - 2026-12-03"
 date: 2026-12-03
 lang: zh
-updated: "11:00"
+updated: "15:00"
+---
+
+<h2 class="batch-heading">🕐 15:00 雷达更新</h2>
+
+> 从 7 条内容中筛选出 2 条重要资讯。
+
+---
+
+**科技新闻**
+1. [联合声明：AI 突破威胁 RSA 与椭圆曲线密码学](#b1500-item-tech-news-1) ⭐️ 9.0/10
+
+**科技博客**
+1. [AI Agent 框架需要 eBPF 式可观测性与约束执行](#b1500-item-tech-blog-1) ⭐️ 5.0/10
+
+---
+
+## 科技新闻
+
+<a id="b1500-item-tech-news-1"></a>
+### [联合声明：AI 突破威胁 RSA 与椭圆曲线密码学](https://openai.com/index/joint-statement-post-quantum-cryptography/) ⭐️ 9.0/10
+
+一份联合声明（通过 OpenAI 网站发布）指出 AI 已取得影响 RSA 和椭圆曲线密码学的突破，促使行业紧急呼吁向「后量子」（或更准确地称为「后 AI」）密码标准迁移。Cloudflare CEO Matthew Prince 确认已获通报，称此事「紧迫」且「意义重大」，但表示目前无法公开全部细节。具体技术细节尚未披露，社区对这一突破是实际攻击还是理论安全等级降低存在明显分歧。
+
+hackernews · thomasm6m6 · 12月3日 03:58 · [社区讨论](https://news.ycombinator.com/item?id=50740554)
+
+**「背景」** 该联合声明由 Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 八家机构共同发布（tool-2-2）。Cloudflare 首席执行官 Matthew Prince 在社交媒体上公开表示已获知相关情况，并呼吁行业紧急迁移至后量子（或更准确地说「后 AI」）密码标准（tool-2-1）。RSA 和椭圆曲线密码学（ECC）是目前互联网加密通信和数字签名的基础，若 AI 已能实质性削弱其安全性，则所有依赖这些算法的系统均面临风险。
+
+**「对现有加密系统的即时影响」** 所有依赖 RSA 或椭圆曲线密码学的系统——包括 TLS 证书、数字签名及加密货币钱包——均面临安全假设被削弱的风险。据相关分析，若椭圆曲线离散对数问题被实际攻破，暴露公钥的加密货币资金将直接受到威胁（tool-3-1）；组织应尽快开展密码学资产盘点，评估哪些系统仍在使用受影响的算法，并启动向后量子或后 AI 标准的迁移规划（tool-3-3）。社区讨论中存在分歧：有观点认为此次突破可能仅将 256 位 ECC 的安全等级降至 128 位以下但尚未构成可实际执行的攻击，因此紧迫程度取决于后续技术细节的披露。
+
+**「社区讨论」** 社区核心分歧在于该突破的实际威胁程度。有评论者（teravor）指出，若为可实际执行的攻击，攻击者早已利用其窃取比特币，因此更可能是将 256 位 ECC 的假设安全等级降至 128 位以下但尚不具备实用性；另有用户注意到旧比特币钱包出现异常活动，引发对实际利用的担忧。部分参与者推测一周前流传的传闻可能与此次事件相关。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Matthew_Prince">Matthew Prince - Wikipedia</a></li>
+<li><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">Joint statement on transition to post -quantum cryptography</a></li>
+<li>What If AI Breaks Modern Cryptography Before Quantum ...</li>
+<li>Preparing for the future AI cryptography break - Aikido Security</li>
+
+</ul>
+</details>
+
+**标签**: `#post-quantum cryptography`, `#AI security`, `#cryptography`, `#cybersecurity`, `#OpenAI`
+
+---
+
+## 科技博客
+
+<a id="b1500-item-tech-blog-1"></a>
+### [AI Agent 框架需要 eBPF 式可观测性与约束执行](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/) ⭐️ 5.0/10
+
+hackernews · ronyw7 · 12月3日 03:55 · [社区讨论](https://news.ycombinator.com/item?id=50740535)
+
+**「背景」** 当前 AI agent 框架在运行过程中缺乏对工具调用、状态变更和决策路径的细粒度可观测性，也缺少对行为边界的强制约束与审计能力。作者以 eBPF 在内核中实现「用户态可编程、内核态强制校验」的机制为类比，提出 agent 框架同样需要一种在运行时对 agent 行为进行拦截、检查和记录的统一基础设施。
+
+**「方案」** 作者的核心论点是：agent 框架应当引入类似 eBPF 的强类型配置、SMT 约束求解和运行时审计层，使 agent 的每一步操作都经过形式化校验而非仅依赖提示词约束。然而，Hacker News 上的讨论指出，这一思路与经典规划（classical planning）领域及已在生产环境中运行约两年的 SMT 约束系统高度重合，其本质可归结为「配置应当强类型化并被强制执行」。评论者 nostrebored 明确表示，agent 开发者正在重新发现这些已有概念，且缺乏约束和审计级别的 agent 部署本身才更值得担忧。另一条评论则从可视化角度提醒，在 LLM 时代信息噪声增大，克制比堆砌功能更重要。整体而言，文章属于概念性立场论证，未提供具体实现经验或量化结果，对 agent 基础设施从业者有参考价值，但在相邻领域已有共识的基础上推进有限。
+
+**「启示」** Agent 框架确实需要形式化的约束执行与可审计性，但这一需求并非新发现，而是经典规划与 SMT 领域已有实践在 agent 场景中的自然延伸；真正的挑战在于将这些成熟机制落地到当前以提示词和沙箱为主的 agent 生态中。
+
+**标签**: `#AI agent infrastructure`, `#observability`, `#eBPF analogy`, `#constraint enforcement`, `#position piece`
+
+---
+
 ---
 
 <h2 class="batch-heading">🕐 11:00 雷达更新</h2>
