@@ -3,8 +3,56 @@ layout: default
 title: "Horizon 每日速递 - 2026-12-04"
 date: 2026-12-04
 lang: zh
-updated: "07:00"
+updated: "11:00"
 ---
+
+<h2 class="batch-heading">🕐 11:00 雷达更新</h2>
+
+> 从 8 条内容中筛选出 2 条重要资讯。
+
+---
+
+**科技博客**
+1. [vLLM 对 Qwen4-35B-A3B 的 Day-0 支持与小型 MoE 推理优化](#b1100-item-tech-blog-1) ⭐️ 7.0/10
+2. [机械工程师用 AI 编码代理构建物理引擎的实战记录](#b1100-item-tech-blog-2) ⭐️ 6.0/10
+
+---
+
+## 科技博客
+
+<a id="b1100-item-tech-blog-1"></a>
+### [vLLM 对 Qwen4-35B-A3B 的 Day-0 支持与小型 MoE 推理优化](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b) ⭐️ 7.0/10
+
+rss · vLLM Blog · 12月4日 00:00
+
+**「背景」** Qwen4-35B-A3B 是 Qwen4 系列首个开源模型，采用 35B 总参数、3B 活跃参数的多模态 MoE 架构，原生支持 1M token 上下文。vLLM 在发布当天即提供跨 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 及阿里平头哥真武 PPU 的支持。
+
+**「方案」** 文章的技术贡献集中在内存效率与小模型开销两个方向。内存方面，模型 40 层中 30 层为 Gated DeltaNet（将上下文压缩为固定大小状态），仅 10 层 QSA 层保留 KV cache 且以 NVFP4 格式存储（比 BF16 小 3.6 倍），使 1M 上下文仅需 8 GiB 而非全 BF16 注意力的 80 GiB；20B 参数的 N-gram 表放在 pinned host memory 中，通过 side stream 在 N-gram 层前异步 gather，避免占用 GPU 显存。小模型开销方面，3B 活跃参数下单请求 decode 步仅约 4 ms，CPU 调度、kernel 启动间隙和采样成为延迟主因。vLLM 实施三项优化：\(1\) MTP 草稿步骤 2、3 的索引器元数据改为 GPU 原地更新，使两步合并为一次 CUDA graph 重放，消除 GPU 空闲；\(2\) 采样 kernel 将每个 token 的词汇表拆分到多个 program 并行处理，避免 4 个 verify 位置仅占用 B300 的 4/148 个 SM；\(3\) 利用 PDL（programmatic dependent launch）将 decode 中短链依赖 kernel 重叠执行，例如 gated residual 链中 down-projection、up-projection 与 router GEMM 三个 kernel 同时驻留。单 B300 上 FP8 检查点单请求达 514 tokens/s（P50 TPOT 1.91 ms），4 并发降至 336 tokens/s。
+
+**「启示」** 文章的核心论点是：当活跃参数降至 3B 量级，模型计算本身不再是瓶颈，围绕计算的 CPU 调度、kernel 启动和采样开销反而主导延迟；这些针对小模型 MoE 的 kernel 级优化（CUDA graph 重放、并行采样掩码、PDL 重叠）具有向同类场景迁移的通用工程价值。
+
+**标签**: `#inference-optimization`, `#moe-serving`, `#kernel-level-engineering`, `#vllm`, `#small-model-overhead`
+
+---
+
+<a id="b1100-item-tech-blog-2"></a>
+### [机械工程师用 AI 编码代理构建物理引擎的实战记录](https://drawsolve.com/blog/building-with-ai) ⭐️ 6.0/10
+
+hackernews · James\_Stryker\_D · 12月4日 00:55 · [社区讨论](https://news.ycombinator.com/item?id=50754860)
+
+**「背景」** 一位拥有 23 年硬件经验的机械/产品设计工程师于 2026 年 4 月离开大型科技公司，首次尝试纯软件项目：独自借助 AI 编码代理构建一个基于第一性原理的工程物理引擎。核心挑战在于如何在 1,000 多次代理会话中维持架构一致性，防止「架构漂移」。
+
+**「方案」** 作者设计的架构将 LLM 与确定性求解器严格分离：LLM 负责将物理问题表述为符号残差方程 R\(x\) = 0，而一个独立的确定性求解器承担所有数学运算与目标求解。项目累计约 30 万行代码，测试套件规模约为产品代码的 75%。最关键的转折出现在第二周：新一代前沿模型（作者提及 Fable 5.2 和 Carbon 4）能够以单个自由代理步骤完成原本需要多步流水线才能解决的任务，使作者耗时五个月搭建的 89 步无状态流水线大部分失效。作者随即将其重构为 15 步，删除约 10 万行代码，同时引擎在新领域上的能力反而增强。社区评论指出，原始脚手架并非浪费——它为新模型提供了必要的上下文基础。作者还强调了一个被忽视的原则：「一旦停止向 AI 输入，输出就永远停止」，以此区分人类意识与代理行为的本质差异。
+
+**「启示」** 在 AI 辅助开发中，精心构建的流水线可能因模型迭代而在数周内被彻底淘汰，但前期工作并非沉没成本——它构成了新模型发挥能力的上下文基础。随着越来越多开发者以 LLM 驱动的方式交付产品，相关最佳实践和模式将逐步浮现。
+
+**标签**: `#AI coding agents`, `#software engineering workflow`, `#LLM-assisted development`, `#personal experience report`, `#engineering tooling`
+
+---
+
+---
+
+<h2 class="batch-heading">🕐 07:00 雷达更新</h2>
 
 > 从 28 条内容中筛选出 7 条重要资讯。
 
