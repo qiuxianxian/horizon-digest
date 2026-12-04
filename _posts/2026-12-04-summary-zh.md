@@ -3,7 +3,37 @@ layout: default
 title: "Horizon 每日速递 - 2026-12-04"
 date: 2026-12-04
 lang: zh
-updated: "11:00"
+updated: "13:00"
+---
+
+<h2 class="batch-heading">🕐 13:00 雷达更新</h2>
+
+> 从 6 条内容中筛选出 1 条重要资讯。
+
+---
+
+**AI 创作者雷达**
+1. [Anthropic Terraform provider 进入公测](#b1300-item-ai-creator-1) ⭐️ 6.0/10
+
+---
+
+## AI 创作者雷达
+
+<a id="b1300-item-ai-creator-1"></a>
+### [Anthropic Terraform provider 进入公测](https://x.com/ClaudeDevs/status/2128621163396088106) ⭐️ 6.0/10
+
+Anthropic 官方开发者账号 ClaudeDevs 宣布，其 Terraform provider 进入公开测试阶段。开发者通过编写一份 Terraform 配置代码，即可创建和管理 Claude 托管智能体、工作区及成员，配置可与其他基础设施一起做版本管理，改动生效前支持预览审查。演示中一次命令即完成工作区、成员和智能体的创建，使用时将 provider 设为 anthropics/anthropic。该功能面向使用 Terraform 进行基础设施管理的开发者，属于平台工具层扩展，非模型或核心产品变化。
+
+telegram · zaihuapd · 12月4日 04:35
+
+**「为什么现在值得关注」** 公测意味着开发者可以立即接入试用，但当前影响范围限于已有 Terraform 工作流的团队。对 Claude 平台生态而言，IaC 支持是平台成熟度的一个信号，但尚未有公开数据表明采用规模或实际生产场景的落地情况。
+
+**「内容切入」** 可做角度：从「AI 智能体正在被纳入基础设施管理流程」这一趋势切入，对比传统 IaC 工具（如 Terraform 管理云资源）与现在管理 AI 智能体的异同，讨论这对团队部署 AI 工作流意味着什么，同时保持克制，不预判其是否会成为主流。
+
+**标签**: `#Anthropic`, `#Terraform`, `#开发者工具`, `#Claude 平台`, `#基础设施即代码`
+
+---
+
 ---
 
 <h2 class="batch-heading">🕐 11:00 雷达更新</h2>
