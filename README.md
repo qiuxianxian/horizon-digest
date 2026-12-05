@@ -5,6 +5,7 @@
 
 ## 最近归档
 
+- **2026-12-06**：[网页版](https://qiuxianxian.github.io/horizon-digest/2026/12/06/summary-zh.html) · [Markdown](_posts/2026-12-06-summary-zh.md)
 - **2026-12-05**：[网页版](https://qiuxianxian.github.io/horizon-digest/2026/12/05/summary-zh.html) · [Markdown](_posts/2026-12-05-summary-zh.md)
 - **2026-12-04**：[网页版](https://qiuxianxian.github.io/horizon-digest/2026/12/04/summary-zh.html) · [Markdown](_posts/2026-12-04-summary-zh.md)
 - **2026-12-03**：[网页版](https://qiuxianxian.github.io/horizon-digest/2026/12/03/summary-zh.html) · [Markdown](_posts/2026-12-03-summary-zh.md)
