@@ -3,7 +3,37 @@ layout: default
 title: "Horizon 每日速递 - 2026-12-06"
 date: 2026-12-06
 lang: zh
-updated: "17:00"
+updated: "21:00"
+---
+
+<h2 class="batch-heading">🕐 21:00 雷达更新</h2>
+
+> 从 6 条内容中筛选出 1 条重要资讯。
+
+---
+
+**AI 创作者雷达**
+1. [中国电信星辰 Xing4.1-Preview 正式发布：285B MoE、升腾训练、主打 Coding 与 Agent](#b2100-item-ai-creator-1) ⭐️ 6.0/10
+
+---
+
+## AI 创作者雷达
+
+<a id="b2100-item-ai-creator-1"></a>
+### [中国电信星辰 Xing4.1-Preview 正式发布：285B MoE、升腾训练、主打 Coding 与 Agent](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247967801&amp;idx=1&amp;sn=323e982da0e784a950bfd4824a4b9b59) ⭐️ 6.0/10
+
+中国电信星辰大模型 Xing4.1-Preview 在中国电信生态大会上正式发布。该模型采用 MoE 架构，总参数 2850 亿、激活参数 170 亿，支持百万 Token 上下文，由 8192 张升腾芯片完成训练，主打 Coding 与长程 Agent 任务。据 SuperCLUE 基准，其在代码和智能体场景中均进入前三名。量子位在文章中展示了 2D 游戏开发、3D 交互模拟器、3D 机械拆解、网络故障排查、企业经营数据分析、大型代码仓库 Bug 修复等场景的实测，但原文在最后一个场景处被截断，完整结果未呈现。需注意该版本为 Preview，性能依据主要来自国内第三方基准 SuperCLUE，国际可比性有限。
+
+rss · 量子位 · 12月6日 09:51
+
+**「为什么现在值得关注」** 这是国内运营商首次以纯升腾芯片集群训练千亿级 MoE 模型并公开实测，对国产算力生态的可行性验证有参考价值。但当前仅为 Preview 版本，且评测体系以国内基准为主，实际能力边界尚待更多独立验证。
+
+**「内容切入」** 可做角度：以「国产算力能否训出有竞争力的 Agent 模型」为线索，将 Xing4.1-Preview 的升腾训练背景、SuperCLUE 排名与量子位实测中 Agent 任务（网络故障排查、跨表数据分析）的具体表现并置，同时明确标注 Preview 状态和评测局限，避免将单一基准排名等同于通用能力。
+
+**标签**: `#中国电信星辰`, `#升腾芯片训练`, `#MoE架构`, `#Coding与Agent`, `#国产大模型`
+
+---
+
 ---
 
 <h2 class="batch-heading">🕐 17:00 雷达更新</h2>
