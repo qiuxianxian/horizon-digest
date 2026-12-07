@@ -3,7 +3,46 @@ layout: default
 title: "Horizon 每日速递 - 2026-12-07"
 date: 2026-12-07
 lang: zh
-updated: "13:00"
+updated: "15:00"
+---
+
+<h2 class="batch-heading">🕐 15:00 雷达更新</h2>
+
+> 从 7 条内容中筛选出 1 条重要资讯。
+
+---
+
+**科技新闻**
+1. [pnpm 12.10.0 前版本存在 CVSS 10 分路径遍历漏洞](#b1500-item-tech-news-1) ⭐️ 7.0/10
+
+---
+
+## 科技新闻
+
+<a id="b1500-item-tech-news-1"></a>
+### [pnpm 12.10.0 前版本存在 CVSS 10 分路径遍历漏洞](https://www.rapid7.com/db/vulnerabilities/cve-2026-145650/) ⭐️ 7.0/10
+
+Rapid7 漏洞库于 12 月 6 日收录了 CVE-2026-145650，称 pnpm 12.0.0 至 12.10.0 之前版本存在路径遍历漏洞，CVSS 评分为满分 10 分。漏洞在启用 enable-global-virtual-store 配置时触发：恶意依赖可通过构造版本字符串将文件写入存储目录之外，覆盖 git hooks 从而实现任意代码执行。该信息目前来源于 Telegram 频道而非 pnpm 官方安全公告，且 CVE 编号格式（CVE-2026-145650）与常见编号规则存在差异，实际影响范围和修复状态尚待官方确认。
+
+telegram · zaihuapd · 12月7日 06:48
+
+**「背景」** pnpm 是 Node.js 生态中广泛使用的包管理器之一，其虚拟存储（virtual store）机制通过符号链接管理依赖文件。\`enable-global-virtual-store\` 是 pnpm 的一项配置选项，启用后会将虚拟存储置于全局路径下，改变了文件写入的隔离边界。Sploitus 已收录该漏洞的公开利用代码（CVE-2026-145650），确认攻击者可通过构造 manifest 中的版本字符串将文件写入存储目录之外，从而覆盖 git hooks 实现任意代码执行。
+
+**「受影响开发者的行动建议」** 使用 pnpm 12.0.0 至 12.9.x 且启用了 enable-global-virtual-store 配置的开发者面临通过恶意依赖覆盖 git hooks 实现任意代码执行的风险，应尽快升级至 12.10.0 或更高版本。不过，该漏洞信息目前仅来自 Telegram 频道转引的 Rapid7 漏洞库条目，尚未见 pnpm 官方安全公告确认，CVE 编号格式（CVE-2026-145650）亦与常见编号规则不符，开发者在采取紧急措施前建议等待官方核实。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://sploitus.com/exploit?id=CVE-2026-145650">VulnCheck — PoC exploit for CVE - 2026 - 145650 | Sploitus</a></li>
+<li><a href="https://sploitus.com/cve/CVE-2026-145650">1 known exploit for CVE - 2026 - 145650</a></li>
+<li><a href="https://pnpm.io/installation">Installation | pnpm</a></li>
+
+</ul>
+</details>
+
+**标签**: `#pnpm`, `#安全漏洞`, `#路径遍历`, `#Node.js 包管理`, `#CVE`
+
+---
+
 ---
 
 <h2 class="batch-heading">🕐 13:00 雷达更新</h2>
