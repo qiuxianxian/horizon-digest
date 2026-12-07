@@ -3,7 +3,46 @@ layout: default
 title: "Horizon 每日速递 - 2026-12-07"
 date: 2026-12-07
 lang: zh
-updated: "09:00"
+updated: "13:00"
+---
+
+<h2 class="batch-heading">🕐 13:00 雷达更新</h2>
+
+> 从 4 条内容中筛选出 1 条重要资讯。
+
+---
+
+**科技新闻**
+1. [匿名 Lean 形式化证明声称解决奇点消去问题](#b1300-item-tech-news-1) ⭐️ 7.0/10
+
+---
+
+## 科技新闻
+
+<a id="b1300-item-tech-news-1"></a>
+### [匿名 Lean 形式化证明声称解决奇点消去问题](https://www.math.ias.edu/~bhatt/resolutions/index.html) ⭐️ 7.0/10
+
+2026 年 12 月，一个匿名证明出现在普林斯顿高等研究院（IAS）数学家 Bhatt 的网页上，声称以 Lean 证明助手形式化了代数几何中的奇点消去（resolution of singularities）问题。据社区评论，Hironaka 于 1966 年因证明该问题的受限版本获得菲尔兹奖，一般情形此后已悬而未决约 60 年。该证明附有 Azure 上的实时 Lean 编译实例，但其匿名性质、尚未经过数学界独立验证，以及据推测可能高达数百万美元的推理成本，均使这一声明的可信度存在重大不确定性。
+
+hackernews · fireflysentinel · 12月7日 01:58 · [社区讨论](https://news.ycombinator.com/item?id=50790089)
+
+**「背景」** 解消奇点（resolution of singularities）是代数几何中的核心问题：将带有奇点的代数簇通过一系列吹操作替换为光滑簇。1970 年，海鲁贺（Heisuke Hironaka）证明了特征零情形下的解消定理并因此获得菲尔兹奖，但正特征情形至今未解，悬置约 60 年。Lean 是一个基于归纳类型论的开源定理证明器，支持形式化数学证明；2026 年 11 月 20 日，Levent Alpöge 曾宣布在 Lean 中完成黎曼猜想的形式化证明（约 17.5 万个 Lean 文件、1740 万行代码，与 Claude 协作），该工作随后由 Lean 社区在 GitHub 上整理，成为近期大型数学结果形式化的先例。
+
+**「社区讨论」** Hacker News 评论中，有用户指出 Hironaka 因证明受限版本获菲尔兹奖、一般情形已开放约 60 年，若属实则意义非凡；另有用户关注匿名作者身份与推理成本，推测若非大型实验室所为则更具新闻价值。部分用户分享了 Lean 证明助手 Zulip 社区的相关讨论链接，但尚无独立验证结论。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Lean_%28proof_assistant%29">Lean ( proof assistant) - Wikipedia</a></li>
+<li><a href="https://www.youtube.com/watch?v=8lDwVyD0Lmo">Exploring the announced Riemann Hypothesis proof ( Lean )... - YouTube</a></li>
+<li><a href="https://github.com/leanprover-community/riemann-hypothesis">leanprover-community/riemann-hypothesis: Lean formalization of the...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#formal-verification`, `#algebraic-geometry`, `#lean`, `#proof-assistants`, `#ai-mathematics`
+
+---
+
 ---
 
 <h2 class="batch-heading">🕐 09:00 雷达更新</h2>
