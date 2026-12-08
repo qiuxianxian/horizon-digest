@@ -3,8 +3,40 @@ layout: default
 title: "Horizon 每日速递 - 2026-12-08"
 date: 2026-12-08
 lang: zh
-updated: "07:00"
+updated: "09:00"
 ---
+
+<h2 class="batch-heading">🕐 09:00 雷达更新</h2>
+
+> 从 4 条内容中筛选出 1 条重要资讯。
+
+---
+
+**AI 创作者雷达**
+1. [GitHub Copilot Fusion 模型路由正式开放，性能与成本主张待独立验证](#b0900-item-ai-creator-1) ⭐️ 6.0/10
+
+---
+
+## AI 创作者雷达
+
+<a id="b0900-item-ai-creator-1"></a>
+### [GitHub Copilot Fusion 模型路由正式开放，性能与成本主张待独立验证](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) ⭐️ 6.0/10
+
+GitHub 宣布 Copilot Fusion 模型路由功能向所有 Copilot 套餐开放，按每轮任务自动选择模型，分三档强度。GitHub 在官方博客中称 Fusion Max 在 Artificial Analysis 编程智能体指数中排名第一，单任务成本约为 Claude Code 搭配 Opus 5.5 的三分之一。费用按所用模型标准费率计算，付费套餐 2026 年底前享七折。需注意，上述排名与成本对比均为 GitHub 自报数据，尚无第三方独立评测佐证；此外「Opus 5.5」这一版本号存疑，截至已知信息 Claude Opus 尚未发布至该版本，可能是转述中的错误或指代尚未发布的版本，需进一步核实。
+
+telegram · zaihuapd · 12月8日 00:23
+
+**「为何值得关注」** 模型自动路由是 AI 编程工具从「用户手动选模型」转向「系统自动调度」的标志性变化，对所有使用 Copilot 的开发者有直接使用意义。但当前可确认的仅是功能已开放和定价策略，性能与成本优势仍停留在公司自述阶段，实际体验需等待独立评测或用户反馈。
+
+**「内容切入」** 可做角度：围绕「公司自报基准 vs 独立验证」这一张力展开——GitHub 宣称编程智能体排名第一、成本仅为竞品三分之一，但缺乏第三方复现数据，且对比基线中的「Opus 5.5」版本存疑。内容可聚焦于：在缺乏独立评测的情况下，开发者应如何理性看待此类性能主张，以及模型路由本身对实际工作流的影响是否值得单独评估。
+
+**标签**: `#Copilot Fusion`, `#模型路由`, `#GitHub`, `#编程智能体基准`, `#AI 工具定价`
+
+---
+
+---
+
+<h2 class="batch-heading">🕐 07:00 雷达更新</h2>
 
 > 从 24 条内容中筛选出 6 条重要资讯。
 
