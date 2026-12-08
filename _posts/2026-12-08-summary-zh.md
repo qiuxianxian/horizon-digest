@@ -3,7 +3,37 @@ layout: default
 title: "Horizon 每日速递 - 2026-12-08"
 date: 2026-12-08
 lang: zh
-updated: "15:00"
+updated: "21:00"
+---
+
+<h2 class="batch-heading">🕐 21:00 雷达更新</h2>
+
+> 从 9 条内容中筛选出 1 条重要资讯。
+
+---
+
+**科技新闻**
+1. [vLLM v0.35.0 发布：新增多模型支持、Python 3.14 与多项性能优化](#b2100-item-tech-news-1) ⭐️ 7.0/10
+
+---
+
+## 科技新闻
+
+<a id="b2100-item-tech-news-1"></a>
+### [vLLM v0.35.0 发布：新增多模型支持、Python 3.14 与多项性能优化](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) ⭐️ 7.0/10
+
+vLLM v0.35.0 于 2026 年 12 月 8 日发布，包含来自 571 位贡献者（其中 193 位为新贡献者）的 1709 个提交。该版本新增 Kimi K3.1 Pro、腾讯 HY4/HY4 Flash、Thinking Machines Inkling 2、NVIDIA Nemotron、Liquid AI LFM3-Omni、MiniCPM5、DeepSeek-V4.1 等模型的推理支持，覆盖 NVIDIA Blackwell、AMD MI355X、Hopper、Ada、Ampere 及 Rubin 平台。默认运行环境从 Python 3.12 升级至 Python 3.14，CUDA 构建升级至 13.2.1，ROCm 镜像升级至 10.1。性能方面，GLM-5.3-Flash 在 GB300 上端到端吞吐提升 27%，MiniMax-M3.1-Flash 在 GB300 上解码步骤加速 32–33%，Qwen4Exp 在 Blackwell 上解码/验证加速 2.63 倍；AMD 侧 DeepSeek-V4.1-Flash 在 8×MI300X 上解码步骤加速 2.16 倍，Kimi-K3 在 MI355X 上输出吞吐提升 46.2%。
+
+github · khluu · 12月8日 11:07
+
+**「背景」** vLLM 是广泛使用的开源大语言模型推理引擎，以高吞吐量和低延迟的模型服务著称，被大量生产环境采用。本次 v0.35.0 属于其常规大版本迭代，但包含多项破坏性变更：移除了 Mamba1 模型与内核、\`lm-format-enforcer\` 结构化输出后端、DBRX 及 TeleChat2/3 等模型支持，并将 embedding/lm\_head LoRA 改为需显式开启。同时，所有发布镜像默认从 Python 3.12 升级至 Python 3.14，CUDA 构建从 13.0 升至 13.2.1，ROCm 镜像升级至 10.1，用户升级时需关注兼容性。
+
+**「升级注意事项」** 该版本包含多项破坏性变更：Mamba1 模型与内核已移除，\`lm-format-enforcer\` 结构化输出后端已删除，DBRX、TeleChat2/3、TeleFLM、OpenPangu-VL 等模型支持被移除，embedding/lm\_head LoRA 改为需显式开启。此外，\`grpc\_server\`、\`api\_server\`、\`run\_batch\` 及 TorchAO 量化后端已标记为弃用，将在 v0.37.0 中彻底删除。依赖上述功能或模型的用户需在升级前迁移至替代方案，并确认 Python 3.14 兼容性。
+
+**标签**: `#vLLM`, `#LLM inference`, `#open source`, `#AI infrastructure`, `#model serving`
+
+---
+
 ---
 
 <h2 class="batch-heading">🕐 15:00 雷达更新</h2>
