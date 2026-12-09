@@ -3,8 +3,40 @@ layout: default
 title: "Horizon 每日速递 - 2026-12-09"
 date: 2026-12-09
 lang: zh
-updated: "07:00"
+updated: "09:00"
 ---
+
+<h2 class="batch-heading">🕐 09:00 雷达更新</h2>
+
+> 从 3 条内容中筛选出 1 条重要资讯。
+
+---
+
+**科技新闻**
+1. [微软 12 月补丁日修复 1326 个漏洞，Exchange 零日漏洞正被利用](#b0900-item-tech-news-1) ⭐️ 7.0/10
+
+---
+
+## 科技新闻
+
+<a id="b0900-item-tech-news-1"></a>
+### [微软 12 月补丁日修复 1326 个漏洞，Exchange 零日漏洞正被利用](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/) ⭐️ 7.0/10
+
+微软 2026 年 12 月补丁日修复了至少 1,326 个漏洞，为史上第二大补丁日，其中 105 个被评为「严重」级别。微软同时警告，攻击者正在利用 Outlook Web Access 中一个尚未修复的跨站脚本漏洞（CVE-2026-145693）窃取或发送 Exchange Server 邮箱中的邮件。该漏洞利用方式为攻击者向 Exchange Server 发送含恶意脚本的邮件，受害者通过 Outlook on the Web 查看后即可被控制。此外，Azure API Management 的 CVE-2026-139934（CVSS 9.8）同样遭活跃利用，攻击者已借此窃取 API 凭据。微软将近期补丁数量激增归因于人工智能技术的进步，Tenable 研究员 Satnam Narang 预测若当前月均约 1,269 个 CVE 的速率持续，2027 年可能修复 12,000 至 15,000 个 CVE。
+
+rss · Krebs on Security · 12月9日 00:42
+
+**「背景」** 2026 年 7 月，Microsoft 曾披露 Exchange Server 存在一个被积极利用的零日漏洞（CVE-2026-42897），当时以临时缓解措施应对，并告知管理员在 7 月更新后移除该缓解。本次 12 月的零日漏洞（CVE-2026-145693）复用了同一缓解方案，但被移除的缓解不会自动恢复，管理员需逐台服务器检查状态。此外，Exchange Server 2016 和 2019 已不再获得修复，Microsoft 建议将其视为永久易受攻击。
+
+**「管理员需立即采取的行动」** Exchange Server 管理员需立即检查各服务器的临时缓解措施状态：微软已重新启用 7 月 CVE-2026-42897 的临时缓解方案，但该方案不会自动恢复，且存在日历打印失效、内联图片不显示、已发布日历返回 HTTP 500 错误等副作用。Exchange Server 2016 和 2019 不会获得永久修复，微软建议将其视为永久存在漏洞。Azure API Management 受影响组织需轮换已泄露的 API 凭据。IIS 服务器管理员应关注 CVE-2026-145705（「iisbleed」），该漏洞可被用于获取 web.config 等敏感文件。
+
+**标签**: `#security`, `#patch-tuesday`, `#exchange-server`, `#zero-day`, `#microsoft`
+
+---
+
+---
+
+<h2 class="batch-heading">🕐 07:00 雷达更新</h2>
 
 > 从 29 条内容中筛选出 4 条重要资讯。
 
