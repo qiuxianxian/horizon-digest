@@ -3,7 +3,37 @@ layout: default
 title: "Horizon 每日速递 - 2026-12-09"
 date: 2026-12-09
 lang: zh
-updated: "13:00"
+updated: "21:00"
+---
+
+<h2 class="batch-heading">🕐 21:00 雷达更新</h2>
+
+> 从 4 条内容中筛选出 1 条重要资讯。
+
+---
+
+**科技博客**
+1. [AI 密码分析突破：真正的瓶颈在基础设施而非数学](#b2100-item-tech-blog-1) ⭐️ 5.0/10
+
+---
+
+## 科技博客
+
+<a id="b2100-item-tech-blog-1"></a>
+### [AI 密码分析突破：真正的瓶颈在基础设施而非数学](https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html) ⭐️ 5.0/10
+
+rss · Schneier on Security · 12月9日 12:03
+
+**「背景」** 近期 AI 系统（Anthropic、MiniMax 等）连续发现针对格基算法和椭圆曲线算法的密码分析攻击，引发公众对密码学安全的担忧。Schneier 作为密码学家指出，这些突破在短期内并不构成实际威胁，但暴露了更深层的部署问题。
+
+**「方案」** Schneier 的核心论点是：密码学家在设计算法时预留了极大的安全余量（如「需要比宇宙年龄长四倍的计算时间」），因此 AI 发现的攻击——如 Anthropic 对格基算法的理论攻击——需要不可能建造的计算机，且慢于已有攻击，仅推动科学进步而非威胁现实安全。椭圆曲线攻击虽涉及广泛使用的算法，但证据表明 NSA 十年前已知此类攻击，且尚不具备实际可行性。Schneier 认为真正的瓶颈不在数学而在基础设施：密码学深嵌于手机、银行系统、网络协议中，从 MD5 到 SHA 的迁移曾耗时十年。他呼吁实现「密码敏捷性」（crypto agility），即像打补丁一样快速更新密码算法。Google 和 Mozilla 的快速响应是积极信号，但暂停前沿 AI 的密码分析研究并非解决方案，因为开源模型仅落后数月。
+
+**「启示」** AI 加速了密码分析的节奏，但数学几乎从不是系统中最薄弱的环节；真正的风险在于基础设施更新速度跟不上突破速度。Schneier 将此比作气候变化——不会明天致命，但拖延数十年几乎必然导致灾难。
+
+**标签**: `#cryptography`, `#AI security`, `#crypto agility`, `#cryptanalysis`, `#security infrastructure`
+
+---
+
 ---
 
 <h2 class="batch-heading">🕐 13:00 雷达更新</h2>
