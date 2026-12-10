@@ -3,7 +3,47 @@ layout: default
 title: "Horizon 每日速递 - 2026-12-10"
 date: 2026-12-10
 lang: zh
-updated: "17:00"
+updated: "19:00"
+---
+
+<h2 class="batch-heading">🕐 19:00 雷达更新</h2>
+
+> 从 5 条内容中筛选出 1 条重要资讯。
+
+---
+
+**科技新闻**
+1. [比利时法院强制 Cloudflare 撤出 1.1.1.1 公共 DNS 解析服务](#b1900-item-tech-news-1) ⭐️ 7.0/10
+
+---
+
+## 科技新闻
+
+<a id="b1900-item-tech-news-1"></a>
+### [比利时法院强制 Cloudflare 撤出 1.1.1.1 公共 DNS 解析服务](https://blog.cloudflare.com/1111-withdrawal-from-belgium/) ⭐️ 7.0/10
+
+比利时法院裁定 Cloudflare 必须将其公共 DNS 解析器 1.1.1.1 从比利时境内撤出，Cloudflare 通过物理移除服务器的方式执行了该判决。Cloudflare 在博客中表示，从一国撤出全球解析器虽需技术调整，但远不如重构无过滤解析器以支持按国家屏蔽特定网站列表那样复杂和代价高昂。此事件引发了关于全球 DNS 基础设施可及性、国家层面法律合规与互联网治理之间张力的广泛讨论，并可能为其他司法管辖区的类似要求树立先例。
+
+hackernews · janee · 12月10日 10:10 · [社区讨论](https://news.ycombinator.com/item?id=50836021)
+
+**「背景」** 1.1.1.1 是 Cloudflare 运营的公共 DNS 解析器，是全球使用量最大的公共 DNS 服务之一。布鲁塞尔法语区商事法院应体育流媒体平台 DAZN 的请求，裁定 Cloudflare 须对特定网站实施屏蔽，并设定每日 10 万欧元的罚款以强制执行。Cloudflare 认为对全球性解析器实施按国家区分的逐站屏蔽在技术上远比整体退出复杂，因此选择自 2027 年 1 月 2 日起停止响应来自比利时 IP 地址的 1.1.1.1 查询，而非在解析器内部构建国家级别的过滤机制。
+
+**「对比利时用户及路由服务的影响」** 比利时用户被迫放弃 1.1.1.1 并寻找替代公共 DNS 服务，社区中有人推荐了欧盟资助的 DNS4EU 作为替代方案。此外，社区用户 J8kes 指出，Cloudflare 的 Argo 智能路由部分依赖 1.1.1.1 的可用性，此次撤出可能显著降低该服务对比利时访客的路由优化效果。社区讨论中还有观点认为，Cloudflare 选择完全撤出而非实施国家级别的内容过滤，可能是为了避免为其他司法管辖区的类似法律请求打开先例，但这一判断属于社区推测而非已证实的事实。
+
+**「社区讨论」** 社区评论中，有用户担忧此举将严重影响 Argo 智能路由对比利时访问者的效果，因为智能路由部分依赖该解析器；另有用户反驳 Cloudflare 关于按国家过滤技术难度更高的说法，认为其真正顾虑是避免为其他类似法律请求打开先例。部分欧洲用户对此表示遗憾，认为此类做法将损害欧洲在技术领域的竞争力；也有用户推荐了欧盟资助的替代公共 DNS 服务 DNS4EU。
+
+<details><summary>参考链接</summary>
+<ul>
+<li>Cloudflare 1.1.1.1 leaves Belgium on January 2, 2027</li>
+<li>Cloudflare Exits Belgium Over DNS Blocking Order — GazeWire</li>
+
+</ul>
+</details>
+
+**标签**: `#DNS infrastructure`, `#internet governance`, `#Cloudflare`, `#legal compliance`, `#network architecture`
+
+---
+
 ---
 
 <h2 class="batch-heading">🕐 17:00 雷达更新</h2>
