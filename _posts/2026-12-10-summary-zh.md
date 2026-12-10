@@ -3,7 +3,68 @@ layout: default
 title: "Horizon 每日速递 - 2026-12-10"
 date: 2026-12-10
 lang: zh
-updated: "11:00"
+updated: "13:00"
+---
+
+<h2 class="batch-heading">🕐 13:00 雷达更新</h2>
+
+> 从 9 条内容中筛选出 2 条重要资讯。
+
+---
+
+**科技新闻**
+1. [Fortinet 确认 FortiManager 认证绕过漏洞已在野利用（CVSS 9.6）](#b1300-item-tech-news-1) ⭐️ 7.0/10
+
+**AI 创作者雷达**
+1. [Apple 2026 年 iPhone 免费应用榜：ChatGPT 与 Gemini 居首](#b1300-item-ai-creator-1) ⭐️ 6.0/10
+
+---
+
+## 科技新闻
+
+<a id="b1300-item-tech-news-1"></a>
+### [Fortinet 确认 FortiManager 认证绕过漏洞已在野利用（CVSS 9.6）](https://www.fortiguard.com/psirt/FG-IR-26-290) ⭐️ 7.0/10
+
+Fortinet 通过其 FortiGuard PSIRT 发布安全公告（FG-IR-26-290），确认 FortiManager 中存在一个 CVSS 评分为 9.6 的严重认证绕过漏洞，且该漏洞已在野外被实际利用。FortiManager 是 Fortinet 用于集中管理 FortiGate 防火墙及其他安全设备的平台，广泛部署于企业网络环境中。由于缺乏原始公告全文，具体受影响版本、修复补丁编号及利用条件等细节尚无法从现有材料中确认。
+
+hackernews · wondersky · 12月10日 01:10 · [社区讨论](https://news.ycombinator.com/item?id=50831882)
+
+**「背景」** FortiManager 是 Fortinet 用于集中管理 FortiGate 防火墙及其他安全设备的平台，FortiAnalyzer 则负责日志分析与合规审计。本次漏洞编号为 CVE-2026-147577（CWE-287，即身份验证不当），由 Fortinet 安全研究员 Theo Leleu 发现，影响 FortiManager 与 FortiAnalyzer 两个组件，CVSS 评分 9.6。Fortinet 在公告 FG-IR-26-290 中列出了四个攻击者 IP 地址及文件 /tmp/a\_auth\_keys.bak 作为在野利用的证据。
+
+**「对管理员的影响」** 部署 FortiManager 的企业网络管理员应优先排查并应用 Fortinet 发布的修复补丁。社区评论中 dhx 指出，若 FortiManager 已按安全最佳实践与业务网络隔离、仅通过堡垒机访问管理接口，则实际风险可能低于 CVSS 9.6 所暗示的水平；但 FortiAnalyzer 等关联系统是否同样被纳入「特权系统」范畴，现有安全标准表述模糊，管理员需自行评估隔离策略是否覆盖到位。
+
+**「社区讨论」** Hacker News 上的讨论以产品体验抱怨为主，缺乏对漏洞技术细节的分析。最具实质意义的观点来自 dhx，他认为 CVSS 9.6 可能高估了真实风险，因为安全标准通常要求将 FortiManager 类系统隔离于业务网络之外；但这一缓解措施对 FortiAnalyzer 等关联组件是否同样适用，标准本身并未给出明确指引。
+
+<details><summary>参考链接</summary>
+<ul>
+<li>Fortinet revises eight advisories, one exploited on FortiManager</li>
+<li>CVE-2026-147577: FortiManager RCE Actively Exploited</li>
+<li>Fortinet says FortiManager auth bypass is exploited in the wild</li>
+
+</ul>
+</details>
+
+**标签**: `#security-vulnerability`, `#network-infrastructure`, `#fortinet`, `#authentication-bypass`, `#patch-management`
+
+---
+
+## AI 创作者雷达
+
+<a id="b1300-item-ai-creator-1"></a>
+### [Apple 2026 年 iPhone 免费应用榜：ChatGPT 与 Gemini 居首](https://appleinsider.com/articles/26/12/09/chatgpt-gemini-beat-social-media-in-2026s-free-iphone-app-rankings) ⭐️ 6.0/10
+
+Apple 于 2026 年 12 月公布年度 iPhone 应用榜单，免费榜前两位分别为 ChatGPT 与 Google Gemini，其后依次为 TikTok、WhatsApp、Google、Threads、YouTube、Instagram、Gmail、CapCut。与 2025 年相比，Gemini 从第 10 位跃升至第 2 位，Threads 从第 2 位降至第 6 位，Claude 进入前 15 名（第 13 位），AI 助手类应用在前 15 名中占据三席。付费榜前两位为 Shadowrocket 与 HotSchedules。完整榜单可在 App Store 的 Today 标签页查看。
+
+telegram · zaihuapd · 12月10日 03:00
+
+**「为何值得关注」** 这是 Apple 年度榜单的常规发布，本身不构成新产品或平台变化，但 Gemini 一年内从第 10 升至第 2、Threads 从第 2 降至第 6 的位移，为「AI 助手在消费级应用中的采用率」提供了一个可量化的年度对比基线。该数据适合作为趋势类选题的支撑材料，单独成文深度有限。
+
+**「内容切入」** 可做角度：以「AI 助手在免费榜中的席位变化」为线索，将 2025→2026 的排名位移（Gemini 升 8 位、Threads 降 4 位、Claude 新入前 15）与同期社交媒体应用的排名变化并置，呈现用户注意力从社交向 AI 工具迁移的年度快照，而非断言因果关系。
+
+**标签**: `#AI应用采用率`, `#App Store榜单`, `#ChatGPT`, `#Google Gemini`, `#年度趋势`
+
+---
+
 ---
 
 <h2 class="batch-heading">🕐 11:00 雷达更新</h2>
