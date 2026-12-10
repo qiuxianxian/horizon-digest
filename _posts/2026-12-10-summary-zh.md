@@ -3,8 +3,52 @@ layout: default
 title: "Horizon 每日速递 - 2026-12-10"
 date: 2026-12-10
 lang: zh
-updated: "07:00"
+updated: "11:00"
 ---
+
+<h2 class="batch-heading">🕐 11:00 雷达更新</h2>
+
+> 从 3 条内容中筛选出 1 条重要资讯。
+
+---
+
+**科技新闻**
+1. [Cisco Secure Email Gateway 未授权 root RCE 遭在野利用](#b1100-item-tech-news-1) ⭐️ 7.0/10
+
+---
+
+## 科技新闻
+
+<a id="b1100-item-tech-news-1"></a>
+### [Cisco Secure Email Gateway 未授权 root RCE 遭在野利用](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW) ⭐️ 7.0/10
+
+Cisco 发布安全公告（cisco-sa-esa-code-inj-8zUTerfW），披露 Secure Email Gateway 存在一个未授权远程代码注入漏洞，攻击者无需认证即可在底层操作系统上以 root 权限执行任意命令，且该漏洞已遭在野利用。社区评论指出，这是不到一年内 Cisco 邮件产品出现的第四个 root 级别漏洞（此前包括 CVE-2025-20393、CVE-2026-76461、CVE-2026-76519），暗示该产品线存在系统性安全缺陷。对于部署了 Cisco Secure Email Gateway 的企业而言，应立即应用补丁或采取缓解措施。
+
+hackernews · wondersky · 12月10日 00:10 · [社区讨论](https://news.ycombinator.com/item?id=50831338)
+
+**「Cisco 邮件产品根权限漏洞频发」** Cisco Secure Email Gateway 在不到一年内已暴露出多个根权限级别漏洞：CVE-2025-20393、CVE-2026-76461（2026 年 9 月披露，同为未认证远程代码执行）和 CVE-2026-76519，本次 CVE-2026-131530 为第四例。Cisco PSIRT 于 2026 年 12 月确认该漏洞正遭受在野利用，攻击者无需任何认证即可在底层操作系统上以 root 权限执行任意命令。
+
+**「影响与行动建议」** Cisco Secure Email Gateway 在邮件安全网关市场中占有 14.2% 的份额，且超过 30 万家组织（包括全部财富 100 强）依赖 Cisco 集成安全组合，SEG 是其中的核心组件。在漏洞已被积极利用的情况下，所有运行该产品的组织面临未经身份验证即可获取操作系统 root 权限的即时风险，应立即部署 Cisco 发布的补丁或缓解措施。
+
+**「社区讨论」** Hacker News 讨论中，有用户询问大型漏洞的发现方式，猜测是否依赖 AI 或模糊测试来加速漏洞挖掘；另一用户确认这是 Cisco 邮件产品一年内第四个 root 级别漏洞，引发对产品安全质量的质疑。多位用户以产品名中的「Secure」一词进行讽刺，认为该命名与频繁出现严重漏洞的现实形成反差。
+
+<details><summary>参考链接</summary>
+<ul>
+<li>Cisco Secure Email Gateway Flaw Exploited for Root Access: Update Anti-Spam Engine Now | Rescana</li>
+<li>Root RCE Zero-Day in Cisco Secure Email Gateway Under Active Exploitation - SecurityWeek</li>
+<li>Secure Email Gateway Market Research Report 2034</li>
+<li>Secure Email Gateway Market Size, Share &amp; Report [2033]</li>
+
+</ul>
+</details>
+
+**标签**: `#security`, `#vulnerability`, `#cisco`, `#enterprise-infrastructure`, `#rce`
+
+---
+
+---
+
+<h2 class="batch-heading">🕐 07:00 雷达更新</h2>
 
 > 从 26 条内容中筛选出 6 条重要资讯。
 
