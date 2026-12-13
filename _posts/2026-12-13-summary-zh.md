@@ -3,8 +3,91 @@ layout: default
 title: "Horizon 每日速递 - 2026-12-13"
 date: 2026-12-13
 lang: zh
-updated: "07:00"
+updated: "09:00"
 ---
+
+<h2 class="batch-heading">🕐 09:00 雷达更新</h2>
+
+> 从 6 条内容中筛选出 3 条重要资讯。
+
+---
+
+**科技新闻**
+1. [OpenAI 扩展黎曼猜想证明通过 Lean 形式化验证](#b0900-item-tech-news-1) ⭐️ 8.0/10
+
+**科技博客**
+1. [软件缺陷是社会建构的](#b0900-item-tech-blog-1) ⭐️ 6.0/10
+
+**AI 创作者雷达**
+1. [OpenAI 11 月营收目标大面积未达成（待核实）](#b0900-item-ai-creator-1) ⭐️ 6.0/10
+
+---
+
+## 科技新闻
+
+<a id="b0900-item-tech-news-1"></a>
+### [OpenAI 扩展黎曼猜想证明通过 Lean 形式化验证](https://math.mit.edu/~drew/erh/) ⭐️ 8.0/10
+
+OpenAI 声称完成了 Dedekind zeta 函数上扩展黎曼猜想（ERH）的证明，相关论文「The extended Riemann hypothesis for Dedekind zeta functions」已发布，且该证明据称通过了 Lean 定理证明器的形式化验证检查。ERH 蕴含经典黎曼猜想（RH）和广义黎曼猜想（GRH），若成立将是数学史上里程碑式成果；该证明与 Alpoge 于 11 月发表的 GRH 证明相互独立。然而，通过 Lean 验证是形式化正确性的必要条件而非充分条件，更广泛的数学社区尚未完成独立审验，当前讨论仍处于早期阶段，社区评论中也存在对证明质量与完整性的质疑。
+
+hackernews · pelican0 · 12月12日 22:48 · [社区讨论](https://news.ycombinator.com/item?id=50870672)
+
+**「背景」** 2026 年 11 月，Levent Alpöge 宣布借助 Anthropic 的 Claude 找到了 Dirichlet L-函数广义黎曼猜想（GRH）的证明。扩展黎曼猜想（ERH）是比 GRH 更强的命题，蕴含经典黎曼猜想和 GRH；OpenAI 此次提交的 ERH 证明与 Alpöge 的 GRH 证明相互独立，意味着 AI 辅助数学证明在一个月内从 GRH 推进到了更强的 ERH。
+
+**「对形式化验证与数学社区的影响」** 对形式化验证生态而言，该证明通过 Lean 检查是数学接受的必要条件但非充分条件；据 Wikipedia 记录，截至 2026 年 10 月该证明仍未获得独立验证。相关报道指出该证明涉及超过 175,000 个 Lean 4 文件，这对 mathlib 等公共数学库的可维护性和可扩展性构成前所未有的压力。社区评论中有人以「vibe-mathing」类比「vibe coding」，担忧 AI 生成的证明虽能通过机器检查但可能缺乏人类可读性，这一担忧目前尚无定论，但提示数学社区需要建立新的审查流程来评估大规模 AI 辅助证明。
+
+**「社区讨论」** 评论者 nomilk 提出「vibe-mathing」类比，认为 AI 生成的数学证明可能经历类似「vibe coding」的演进路径——初期形式上正确但结构混乱、对人类读者不友好，随后逐步改善；这一观点属于个人推测而非已确立的事实。ks2048 则从工程协作角度提出疑问：各实验室是否应共建共享的 mathlib 知识库，还是各自独立推进，并指出公众认知中不同实验室的数学成果已趋于模糊为「AI 做到了」这一笼统印象。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/">Alpöge/Claude proof of the Generalized Riemann Hypothesis</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Riemann_hypothesis">Riemann hypothesis - Wikipedia</a></li>
+<li><a href="https://news.quantosei.com/2026/11/20/riemann-hypothesis-proof/">Riemann Hypothesis Proof Claimed: AI-Human... - QuantoSei News</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI-for-mathematics`, `#formal-verification`, `#Lean-prover`, `#OpenAI`, `#Riemann-hypothesis`
+
+---
+
+## 科技博客
+
+<a id="b0900-item-tech-blog-1"></a>
+### [软件缺陷是社会建构的](https://seangoedecke.com/software-bugs-are-socially-constructed/) ⭐️ 6.0/10
+
+rss · Sean Goedecke · 12月13日 00:00
+
+**「背景」** 软件缺陷并非代码的内在属性，而是程序与相关人类之间关系的产物。作者 Sean Goedecke 用具体工程案例论证这一看似哲学化的观点，并指出其实际意义在于帮助工程师管理预期。
+
+**「方案」** 作者通过多个层次展开论证。在现象层面，某些精心设计的「功能」本身就是 bug（如精简引导流程后用户困惑），某些「缺失」也是 bug（用户不关心你是否尝试过实现，只关心它是否可用），而专业软件如 Linux 中「你用法不对」的 bug 则只有足够熟练的用户才有资格判定。对于崩溃、500 错误等「显然的 bug」，作者承认其存在，但指出其「显然」恰恰源于所有人的共识，而非客观性。核心框架在于「谁有权定义 bug」随项目规模转移：小项目中开发者即用户，bug 是意图与实现的差距；中等项目中用户期望成为判定标准，开发者说「这不是 bug 是 feature」几乎不会让用户满意；大型公司中管理者和商业利益决定什么算 bug，企业客户的声音压过免费用户。由此推出「无 bug 代码」在概念上不可能——它要求开发者、管理者和用户完美对齐，而这本质上是人类协调的不可约难度。作者同时承认消除「显然 bug」仍然值得努力，并指出近两年 AI agent 已不再犯 off-by-one 等低级错误，但社会性 bug 不会因此消失。
+
+**「启示」** 理解 bug 的社会建构性并非否定消除 bug 的努力，而是帮助工程师建立合理预期——包括对 AI agent 能否「消灭 bug」这一问题的判断：技术能力可以压缩「显然 bug」区间，但无法消除人类协调的固有难度。
+
+**标签**: `#software-engineering-philosophy`, `#requirements-vs-implementation`, `#stakeholder-management`, `#AI-agents`, `#perspective-essay`
+
+---
+
+## AI 创作者雷达
+
+<a id="b0900-item-ai-creator-1"></a>
+### [OpenAI 11 月营收目标大面积未达成（待核实）](https://aihot.news/daily/2026-12-13) ⭐️ 6.0/10
+
+AIHOT 日报援引《华尔街日报》称，OpenAI 11 月多数营收目标未达成：企业产品销售额差 42%，企业客户销售环比仅增 1%，消费者业务增 6%，年化营收约 500 亿美元。报道将放缓归因于年内降价及 GPT 6.2 反响平平，并称公司希望刚发布的 6.3 Astra 能扭转局面。需注意，本条为 AIHOT 对 WSJ 报道的二次聚合，未附原始链接，上述数字无法独立核实；「反响平平」「扭转局面」等表述带有推测色彩。同日还汇总了 PostHog 披露 329 个第三方 AI 提供商密钥泄露的安全事件，以及 Anthropic 工程师演示 Claude Code 新增「Learn by Doing」输出风格。
+
+rss · AIHOT 日报 · 12月13日 00:00
+
+**「为何值得关注」** 若 WSJ 数据属实，OpenAI 企业端销售差 42% 是迄今公开报道中少见的营收目标缺口信号，可能影响市场对 AI 商业化节奏的判断。但目前仅有二次转述，数据口径（「目标」指内部 KPI 还是对外承诺、环比基线如何定义）尚不明确，在回溯原文前不宜将数字当作已确认事实。
+
+**「内容切入」** 可做角度：以「营收目标缺口」与「6.3 Astra 能否扭转」之间的张力为线索，梳理 OpenAI 从 GPT 6.2 到 6.3 的产品节奏变化，同时明确标注数据尚未独立核实，引导读者关注 WSJ 原文而非仅凭聚合摘要下结论。
+
+**标签**: `#OpenAI营收`, `#AI商业动态`, `#安全事件`, `#日报聚合`, `#待核实`
+
+---
+
+---
+
+<h2 class="batch-heading">🕐 07:00 雷达更新</h2>
 
 > 从 16 条内容中筛选出 3 条重要资讯。
 
