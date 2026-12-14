@@ -3,8 +3,40 @@ layout: default
 title: "Horizon 每日速递 - 2026-12-14"
 date: 2026-12-14
 lang: zh
-updated: "07:00"
+updated: "15:00"
 ---
+
+<h2 class="batch-heading">🕐 15:00 雷达更新</h2>
+
+> 从 4 条内容中筛选出 1 条重要资讯。
+
+---
+
+**科技博客**
+1. [用 ESP32-C3 旁路 I2C 总线修正宜家 ALPSTUGA 温度偏差](#b1500-item-tech-blog-1) ⭐️ 5.0/10
+
+---
+
+## 科技博客
+
+<a id="b1500-item-tech-blog-1"></a>
+### [用 ESP32-C3 旁路 I2C 总线修正宜家 ALPSTUGA 温度偏差](https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track/) ⭐️ 5.0/10
+
+rss · Hackaday · 12月14日 06:00
+
+**「背景」** 宜家 ALPSTUGA 是一款支持 Matter over Thread 的平价环境监测仪，可测量温度、湿度、CO₂ 和颗粒物，但其温度读数存在偏差。设备主控为 EFR32MG24 SoC，无法直接修改固件，作者 Tobias Stanzel 需要另寻路径。
+
+**「方案」** Tobias 发现 ALPSTUGA 内部的 SEN63C 传感器支持通过 I2C 总线接收温度修正偏移量。他使用一块 XIAO ESP32-C3 旁路接入该 I2C 总线，向传感器注入校准偏移，同时顺带嗅探传感器原始数据并推送至 Home Assistant。由于 I2C 协议还暴露了 CO₂ 传感器校准和颗粒物计数器清洁循环的指令，他也一并实现了这些功能。整个方案不干扰 ALPSTUGA 的正常运行，移除 ESP32 即可恢复出厂状态。不过拆机过程较为困难，Tobias 在操作中损坏了一台设备。文章指出，2021 年曾有人用 ESP8266 对宜家 VINDRIKTNING 空气质量仪做过类似旁路，当时传感器走的是 UART 而非 I2C，说明这种「总线旁路注入」模式在宜家设备改装中已有先例。文章未提供校准偏移的确定方法、长期漂移表现或功耗分析等细节。
+
+**「启示」** 当设备固件不可修改时，旁路其内部传感器总线并注入校准参数是一种低侵入、可逆的修正手段；这一模式在宜家生态中已反复出现，对同类 I2C/UART 传感器设备的改装具有参考价值。
+
+**标签**: `#ESP32`, `#I2C bus tapping`, `#sensor calibration`, `#smart home`, `#IKEA hack`
+
+---
+
+---
+
+<h2 class="batch-heading">🕐 07:00 雷达更新</h2>
 
 > 从 16 条内容中筛选出 5 条重要资讯。
 
