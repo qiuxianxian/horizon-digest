@@ -3,7 +3,37 @@ layout: default
 title: "Horizon 每日速递 - 2026-12-15"
 date: 2026-12-15
 lang: zh
-updated: "09:00"
+updated: "15:00"
+---
+
+<h2 class="batch-heading">🕐 15:00 雷达更新</h2>
+
+> 从 3 条内容中筛选出 1 条重要资讯。
+
+---
+
+**科技博客**
+1. [Telly Boy：用微控制器直驱 CRT 电视输出彩色视频](#b1500-item-tech-blog-1) ⭐️ 5.0/10
+
+---
+
+## 科技博客
+
+<a id="b1500-item-tech-blog-1"></a>
+### [Telly Boy：用微控制器直驱 CRT 电视输出彩色视频](https://hackaday.com/2026/12/14/telly-boy-makes-color-tv-on-any-microcontroller/) ⭐️ 5.0/10
+
+rss · Hackaday · 12月15日 06:00
+
+**「背景」** Duke Dougal 受 CNLohr 和 Bitluni 等先驱的复合视频黑客项目启发，试图用微控制器直接驱动老式 CRT 电视输出彩色复合视频信号，而无需传统数模转换器（DAC）。
+
+**「方案」** 核心思路是将高速单比特数字流直接送入电视，利用 CRT 电视内部相对缓慢的模拟电路对信号进行平滑，使其充当一个非故意的 ΔΣ 转换器。整个方案仅需两根信号线加地线即可同时传输视频和音频，几乎不需要额外元器件。具体实现选用 CH559 芯片，利用其高速 LED 外设输出比特流，USB 主机功能则用于挂载 U 盘读取内容；但芯片内存有限，需要「追赶电子束」等技巧来应对。作者指出该项目本质上是一个「脏」的 hack，其效果可能高度依赖具体电视型号的模拟电路特性。文章本身仅作为新闻简讯，将技术细节指向两段外部视频和一份汇总先驱方法的 PDF 文档，未提供带宽分析、量化结果或跨机型验证。
+
+**「启示」** 模拟电路的带宽限制本身可以成为数字信号转换的资源，这一思路极具启发性；但作者也坦承其可移植性存疑，且该简讯缺乏独立的技术验证，更适合作为深入探索的入口而非完整参考。
+
+**标签**: `#composite video`, `#embedded systems`, `#hackery`, `#delta-sigma modulation`, `#microcontroller`
+
+---
+
 ---
 
 <h2 class="batch-heading">🕐 09:00 雷达更新</h2>
