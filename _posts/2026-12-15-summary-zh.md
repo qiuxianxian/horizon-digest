@@ -3,8 +3,40 @@ layout: default
 title: "Horizon 每日速递 - 2026-12-15"
 date: 2026-12-15
 lang: zh
-updated: "07:00"
+updated: "09:00"
 ---
+
+<h2 class="batch-heading">🕐 09:00 雷达更新</h2>
+
+> 从 7 条内容中筛选出 1 条重要资讯。
+
+---
+
+**AI 创作者雷达**
+1. [Apple 智能功能据称面向中国用户上线，部分接入阿里千问](#b0900-item-ai-creator-1) ⭐️ 7.0/10
+
+---
+
+## AI 创作者雷达
+
+<a id="b0900-item-ai-creator-1"></a>
+### [Apple 智能功能据称面向中国用户上线，部分接入阿里千问](https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/?utm_source=chatgpt.com) ⭐️ 7.0/10
+
+据 Telegram 频道「科技圈·茶馆」转述，Apple 随 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3 更新面向中国用户推出首批 Apple 智能功能，涵盖实时翻译、写作工具、视觉智能、照片消除、智绘表情及自然语言搜索等场景，并与阿里巴巴合作在 Siri、写作工具和视觉智能中接入千问模型的文本与图像理解能力。该消息来源为 Telegram 转述，所附 URL 指向 apple.com.cn/newsroom/2026/12/ 路径；版本号（iOS 27.3、macOS Golden Gate 27.3）与 Apple 已知版本序列存在明显异常，日期标注为 2026 年 12 月，目前无法独立核实真伪。
+
+telegram · zaihuapd · 12月15日 00:03
+
+**「为何值得关注」** 若消息属实，这将是 Apple 智能功能首次在中国大陆落地，且选择阿里巴巴千问作为本地化合作方，对中文 AI 应用生态具有直接意义；但当前证据链仅依赖单一 Telegram 转述，版本号异常且无法交叉验证，尚不能确认发布已实际发生。
+
+**「内容切入」** 可做角度：以「Apple 智能在中国的合作模式」为线索，梳理消息中提到的具体功能清单（实时翻译、视觉智能、写作工具等）与千问接入点之间的对应关系，同时明确标注消息来源与待核实状态，避免将未证实信息当作已发生事实呈现。
+
+**标签**: `#Apple 智能`, `#阿里巴巴千问`, `#中国 AI 落地`, `#Siri 本地化`, `#平台合作`
+
+---
+
+---
+
+<h2 class="batch-heading">🕐 07:00 雷达更新</h2>
 
 > 从 35 条内容中筛选出 8 条重要资讯。
 
