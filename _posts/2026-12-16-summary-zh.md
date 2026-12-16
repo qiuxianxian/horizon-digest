@@ -3,7 +3,37 @@ layout: default
 title: "Horizon 每日速递 - 2026-12-16"
 date: 2026-12-16
 lang: zh
-updated: "13:00"
+updated: "15:00"
+---
+
+<h2 class="batch-heading">🕐 15:00 雷达更新</h2>
+
+> 从 5 条内容中筛选出 1 条重要资讯。
+
+---
+
+**AI 创作者雷达**
+1. [Google 向免费 Gemini Mac 用户开放后台 Computer Use](#b1500-item-ai-creator-1) ⭐️ 6.0/10
+
+---
+
+## AI 创作者雷达
+
+<a id="b1500-item-ai-creator-1"></a>
+### [Google 向免费 Gemini Mac 用户开放后台 Computer Use](https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/) ⭐️ 6.0/10
+
+Google 为 Mac 和 Windows 版 Gemini 应用推出四项免费更新。Mac 端 Computer Use 向免费账户开放，可在后台执行填写网页表单、比较运费报价、编辑照片等操作，期间屏幕和鼠标仍可使用。Gemini 同时新增 Apple Mail、Notes、Calendar 等应用连接能力，支持将笔记、CSV 或文件夹转为文档、演示文稿和网页应用。Windows 端新增 Alt+G 迷你聊天和共享窗口功能。需注意：Computer Use 英文版目前仅限美国、印度、日本、韩国，文件夹访问在部分区域受限。
+
+telegram · zaihuapd · 12月16日 05:43
+
+**「为什么现在值得关注」** 将后台 Computer Use 从付费或实验阶段下放到免费层，是 agentic AI 从「对话助手」向「后台操作代理」演进的一个具体落地信号。但英文版的地域限制意味着中文用户短期内无法直接体验，实际影响范围有限。
+
+**「内容切入」** 可做角度：Google 把后台 Computer Use 免费开放，但英文版仅限美印日韩——「免费」与「地域门槛」之间的张力，折射出 agentic AI 普及节奏中区域分化的现实。适合放入「AI 代理能力普及」系列，而非单独成文。
+
+**标签**: `#Computer Use`, `#Gemini 更新`, `#AI 代理`, `#免费功能`, `#跨平台集成`
+
+---
+
 ---
 
 <h2 class="batch-heading">🕐 13:00 雷达更新</h2>
