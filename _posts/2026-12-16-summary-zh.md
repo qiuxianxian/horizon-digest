@@ -3,7 +3,37 @@ layout: default
 title: "Horizon 每日速递 - 2026-12-16"
 date: 2026-12-16
 lang: zh
-updated: "09:00"
+updated: "11:00"
+---
+
+<h2 class="batch-heading">🕐 11:00 雷达更新</h2>
+
+> 从 5 条内容中筛选出 1 条重要资讯。
+
+---
+
+**AI 创作者雷达**
+1. [Claude Code 上线语音对话 Beta](#b1100-item-ai-creator-1) ⭐️ 6.0/10
+
+---
+
+## AI 创作者雷达
+
+<a id="b1100-item-ai-creator-1"></a>
+### [Claude Code 上线语音对话 Beta](https://claude.com/changelog/voice-conversations-in-claude-code) ⭐️ 6.0/10
+
+2026 年 12 月 15 日，Anthropic 在官方更新日志中宣布，Claude Code 网页版和桌面版以 Beta 形式上线语音对话功能。用户在会话中点击「Talk to Claude」即可开始，Claude 会保持对话、按指令执行编码、测试和提交 PR 等操作并汇报进展。云端和本地会话均支持，目前面向 Pro、Max、Ultra 和 Team 套餐用户开放。官方演示中，Claude 完成了修复 cart.ts 优惠券计算 bug、运行测试、确认 API 未变后提交代码并发起 PR 的完整流程。
+
+telegram · zaihuapd · 12月16日 02:45
+
+**「为什么现在值得关注」** 这是 Anthropic 首次将语音交互引入其编程工具产品线，标志着 AI 编程助手从纯文本指令向多模态交互迈出一步。不过该功能仍处于 Beta 阶段，实际稳定性和覆盖范围尚待验证，对开发者工作流的真实影响需要更多用户反馈才能判断。
+
+**「内容切入」** 可做角度：从「语音交互在 AI 编程工具中的落地」切入，对比此前 AI 编程助手以文本为主的操作模式，分析语音指令在复杂编码任务（如修 bug、跑测试、提 PR）中的实际体验与局限，同时指出 Beta 阶段的不确定性。
+
+**标签**: `#Claude Code`, `#语音交互`, `#AI 编程工具`, `#Anthropic`, `#Beta 功能`
+
+---
+
 ---
 
 <h2 class="batch-heading">🕐 09:00 雷达更新</h2>
